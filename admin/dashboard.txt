@@ -1,0 +1,6 @@
+<h3>📊 Tổng quan hệ thống (Admin)</h3>
+<div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:10px;">
+    <div style="background:#eee; padding:15px;">Doanh thu: <b>120.000.000đ</b></div>
+    <div style="background:#eee; padding:15px;">Đơn hàng mới: <b>15</b></div>
+    <div style="background:#eee; padding:15px;">Đối tác chờ duyệt: <b>3</b></div>
+</div>
